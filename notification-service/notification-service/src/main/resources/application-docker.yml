@@ -1,0 +1,16 @@
+spring:
+  config:
+    import: "optional:configserver:http://config-server:8888"
+  
+  kafka:
+    bootstrap-servers: kafka:9092
+
+eureka:
+  instance:
+    lease-renewal-interval-in-seconds: 10
+    lease-expiration-duration-in-seconds: 30
+    prefer-ip-address: true
+
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka

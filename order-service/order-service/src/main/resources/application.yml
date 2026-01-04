@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: order-service
+
+  cloud:
+    config:
+      enabled: false
+
+server:
+  port: 8083

@@ -1,0 +1,14 @@
+spring:
+  config:
+    import: optional:configserver:http://config-server:8888
+
+  datasource:
+    url: jdbc:postgresql://postgres-user:5432/usersdb
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka
